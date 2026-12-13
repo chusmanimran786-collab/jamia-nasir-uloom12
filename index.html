@@ -1,0 +1,28 @@
+<!doctype html><html lang="ur" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>جامع ناصر العلوم</title><link rel="stylesheet" href="/style.css"></head>
+<body><header><nav><a href="#home">ڈیش بورڈ</a><a href="#new">نئی رسید</a><a href="#history">ریکارڈ</a><button id="logout">لاگ آؤٹ</button></nav></header>
+<main><p id="note" role="alert"></p>
+<section id="home">
+<div class="hero"><p>السلام علیکم ورحمۃ اللہ</p><h1>جامع ناصر العلوم</h1><p>مدکے دھاریوال<br>تحصیل کوٹ رادھا کشن<br>ضلع قصور</p><p class="small">بانی: پیر قاری محمد حسن ناصر</p></div>
+<div class="grid" id="stats"></div>
+<p class="small">ریکارڈ صرف اسی فون یا کمپیوٹر کے اسی براؤزر میں محفوظ ہوتا ہے۔</p>
+</section>
+<section id="new" hidden><div class="card">
+<form id="f" novalidate>
+<label>تاریخ<input type="date" id="date"></label>
+<label>رسید نمبر<input id="no" inputmode="numeric" maxlength="8" dir="ltr"></label>
+<label>نام<input id="name" maxlength="50"></label>
+<label>پتہ<input id="address" maxlength="90"></label>
+<label>رقم (روپے)<input id="amount" inputmode="numeric" maxlength="9" dir="ltr"></label>
+<label>عطیہ کی قسم<select id="type"><option value="">منتخب کریں</option><option>ماہانہ</option><option>سالانہ</option></select></label>
+<label>ادائیگی کا طریقہ<select id="pay"><option value="">منتخب کریں</option><option>نقد</option><option>آن لائن</option></select></label>
+<button id="make">رسید تیار کریں</button></form></div>
+<p id="msg" role="alert"></p>
+<canvas id="c" width="2000" height="1182"></canvas>
+<div class="actions"><button id="dl" disabled>PNG ڈاؤن لوڈ کریں</button><button id="wa" disabled>واٹس ایپ پر شیئر کریں</button><button id="reset" class="ghost">نئی رسید بنائیں</button><a class="btn ghost" href="#home">واپس جائیں</a></div>
+</section>
+<section id="history" hidden>
+<div class="filters"><input id="q" placeholder="نام یا رسید نمبر تلاش کریں"><input type="date" id="fd" aria-label="تاریخ"><select id="ft"><option value="">تمام عطیات</option><option>ماہانہ</option><option>سالانہ</option></select><select id="fp"><option value="">تمام طریقے</option><option>نقد</option><option>آن لائن</option></select></div>
+<div id="list"></div><button id="more" class="ghost" hidden>مزید دکھائیں</button>
+</section></main>
+<dialog id="ask"><p>کیا آپ واقعی لاگ آؤٹ کرنا چاہتے ہیں؟</p><div class="actions"><button id="no_" class="ghost">واپس جائیں</button><button id="yes">لاگ آؤٹ کریں</button></div></dialog>
+<script src="/app.js"></script></body></html>
